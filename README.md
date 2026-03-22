@@ -1,18 +1,55 @@
 # Relational Database Design: Midterm
 
-Relational database design midterm project for a fictional ride-sharing company (RidesRUs), including entity-relationship diagram creation and SQL DDL/DML implementation demonstrating core database design competencies.
+Undergraduate Database Management midterm project designing and implementing a relational database for a fictional ride-sharing company, RidesRUs — includes an entity-relationship diagram and SQL DDL/DML scripts demonstrating core database design and querying skills.
+
+---
 
 ## Skills Demonstrated
-- Entity-relationship (ER) diagram design
-- Relational schema normalization
-- SQL DDL (CREATE TABLE, constraints, primary/foreign keys)
-- SQL DML (INSERT, SELECT, JOIN queries)
-- Database design problem-solving under exam conditions
+
+- **ER Diagram Design** — Modeling entities, attributes, and relationships for a real-world business scenario
+- **Relational Schema Design** — Translating an ERD into a normalized relational schema
+- **SQL DDL** — Writing CREATE TABLE statements with primary keys, foreign keys, and constraints
+- **SQL DML** — Writing INSERT, SELECT, and JOIN queries against the designed schema
+- **Database Problem Solving** — Designing and implementing a complete database under exam conditions
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `visuals/ridesrus_erd.png` | Entity-relationship diagram for the RidesRUs database schema |
+| `sql/ridesrus_midterm_part2.sql` | Midterm Part 2 — SQL DDL and DML implementation |
+| `sql/ridesrus_midterm_queries.sql` | Additional SQL queries and schema work |
+
+---
+
+## Repository Structure
+
+```text
+relational-database-design-midterm/
+├── README.md
+├── sql/
+│   ├── ridesrus_midterm_part2.sql
+│   └── ridesrus_midterm_queries.sql
+└── visuals/
+    └── ridesrus_erd.png
+```
+
+---
 
 ## Tools & Technologies
-- SQL, ERD diagramming tools
 
-## Contents
-- `ridesrus_erd.png` — entity-relationship diagram for the RidesRUs schema
-- `midterm part 2 work_ww.sql` — primary SQL implementation
-- `more midterm_ww.sql` — additional SQL queries and schema work
+`SQL` `Entity-Relationship Diagram` `Relational Database Design` `DDL` `DML` `Database Normalization`
+
+---
+
+## About This Repository
+
+This repository is part of a broader data and analytics portfolio. The work here reflects foundational skills in relational database design directly relevant to roles in:
+
+- Data Engineering
+- Database Administration
+- Business Intelligence Engineering
+- Data Analysis
+- Backend Development
