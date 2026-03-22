@@ -19,8 +19,8 @@ Undergraduate Database Management midterm project designing and implementing a r
 | File | Description |
 |------|-------------|
 | `visuals/ridesrus_erd.png` | Entity-relationship diagram for the RidesRUs database schema |
-| `sql/ridesrus_midterm_part2.sql` | Midterm Part 2 — SQL DDL and DML implementation |
-| `sql/ridesrus_midterm_queries.sql` | Additional SQL queries and schema work |
+| `sql/ridesrus_schema_ddl.sql` | DDL schema for RidesRUs — tables, foreign keys, constraints, and schema evolution via ALTER TABLE |
+| `sql/northwind_ebeauty_queries.sql` | Analytical SQL queries across Northwind and e-beauty datasets — JOINs, CTEs, window functions, and aggregations |
 
 ---
 
@@ -30,8 +30,8 @@ Undergraduate Database Management midterm project designing and implementing a r
 relational-database-design-midterm/
 ├── README.md
 ├── sql/
-│   ├── ridesrus_midterm_part2.sql
-│   └── ridesrus_midterm_queries.sql
+│   ├── ridesrus_schema_ddl.sql
+│   └── northwind_ebeauty_queries.sql
 └── visuals/
     └── ridesrus_erd.png
 ```
